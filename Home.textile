@@ -1,0 +1,3 @@
+Welcome to the compte wiki!
+ This project is an attempt to solidify our python knowledge and use what we studied to do work.The website in still in development.
+For contact yopasylvestre@gmail.com
